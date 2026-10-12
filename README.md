@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Salut, moi c'est Matis ! 👋</h1>
-  <h3>👨‍💻 Étudiant en BUT Informatique (Parcours RACDV) @ IUT Montpellier</h3>
+  <h3>👨‍💻 Étudiant en BUT Informatique (Parcours Réalisation d'Applications) @ IUT Montpellier</h3>
   
   <p>
     Passionné par la conception logicielle et le développement d'applications interactives, je construis des projets allant des moteurs de jeux aux prototypes IoT.
