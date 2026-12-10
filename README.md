@@ -1,55 +1,59 @@
-<div align="center">
-  <h1>Salut, moi c'est Matis ! 👋</h1>
-  <h3>👨‍💻 Étudiant en BUT Informatique (Parcours Réalisation d'Applications) @ IUT Montpellier</h3>
-  
-  <p>
-    Passionné par la conception logicielle et le développement d'applications interactives, je construis des projets allant des moteurs de jeux aux prototypes IoT.
-  </p>
+# Salut, moi c'est Matis
 
-</div>
+Étudiant en 2e année de **BUT Informatique** (parcours RACDV) à l'IUT de Montpellier-Sète.
+
+Je suis curieux de pas mal de choses : j'aime bien toucher autant au dev applicatif et web qu'au hardware, à l'auto-hébergement Linux/Docker, aux jeux vidéo ou à la photo. Sur ce compte, je mets mes projets de cours et quelques trucs persos que je construis pour apprendre.
 
 ---
 
-## 🎯 Recherche d'Alternance / Stage (2027-2028)
+## Stage / Alternance (2027-2028)
 
-Je suis activement à la recherche d'un **stage** ou d'une **alternance** en développement logiciel dans la région de Montpellier.
+Je cherche un **stage** ou une **alternance** en développement logiciel ou web autour de Montpellier. Si un de mes projets t'intéresse, tu peux me contacter par mail ou sur LinkedIn plus bas.
 
 ---
 
-## 🛠️ Stack Technique & Outils
+## Outils et technos que j'utilise
 
-* **Langages :** 
+- **Langages :**
   ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+  ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
   ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
   ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
   ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-  ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-* **Technologies Web & Scripting :** 
+  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+- **Web & Interfaces :**
+  ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+  ![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
   ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
   ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-  ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-* **Environnements & Outils :** 
+  ![JavaFX](https://img.shields.io/badge/-JavaFX-4796D6?style=flat-square&logo=java&logoColor=white)
+- **Environnement & Bidouille :**
   ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
   ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
   ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+  ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
   ![Godot](https://img.shields.io/badge/-Godot-478CBF?style=flat-square&logo=godot-engine&logoColor=white)
   ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
-## 📁 Projets Majeurs
+## Quelques projets
 
-* 🃏 **[Dominion JavaFX]** : Développement complet d'une version numérique du jeu de société. Mise en place d'une architecture MVC, gestion complexe des états et des tours de jeu, et conception d'une interface graphique interactive.
-* ♠️ **[Java Blackjack Engine]** : Conception d'un moteur de jeu simulant les règles officielles du casino. Intégration d'une IA décisionnelle basée sur le calcul d'espérance de gain via 100 000 simulations Monte-Carlo.
-* 👾 **[Party on the deathfloor - Code Game Jam]** : Développement rapide en équipe (8 personnes / 30h) d'un jeu vidéo 2D horrifique sous Godot Engine. Intégration des mécaniques de jeu et conception de l'UI.
-* 🏠 **[Prototype IoT Domotique]** : Conception d'un système embarqué (Arduino, capteurs NFC) pour une chatière et un distributeur connectés, interfacé avec une application Android dédiée pour la gestion des notifications.
+- **[Dominion Seaside](https://github.com/Matis-Chedru/Dominion-Project)** (Java / JavaFX) : version numérique du jeu de société réalisée en binôme, avec un moteur de règles, des tests unitaires et un client JavaFX branché en WebSockets.
+- **Blackjack & IA Monte-Carlo** (Java) : jeu de Blackjack en console refait en orienté objet, avec un bot qui joue en calculant son espérance de gain sur 100 000 simulations.
+- **Party on the deathfloor** (Godot) : jeu 2D de gestion/horreur monté en 30h en équipe pendant la Code Game Jam (mécaniques de jeu et interface).
+- **Chatière & distributeur connectés** (Arduino / NFC) : projet de domotique avec capteurs NFC, caméra et une appli Android pour suivre les passages et recevoir des notifs.
 
-*(N'hésitez pas à explorer mes dépôts publics pour consulter mon code !)*
+### En ce moment
+
+- Une appli web de gestion d'alumni pour mon IUT en équipe (PHP 8.4, PostgreSQL, Agile Scrum).
+- Mon portfolio web perso en React et Tailwind CSS.
+- Mon serveur maison sous Docker (Raspberry Pi) pour héberger mes photos, mes médias et mes projets web.
 
 ---
 
-## 📫 Me contacter
+## Contact
 
-* <img src="https://img.icons8.com/color/48/000000/linkedin.png" width="16"/> **LinkedIn :** [Matis Chedru](https://www.linkedin.com/in/matis-chedru/)
-* <img src="https://img.icons8.com/color/48/000000/gmail.png" width="16"/> **Email :** [matis.chedru@gmail.com](mailto:matis.chedru@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Matis_Chedru-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matis-chedru/)
+[![Email](https://img.shields.io/badge/Email-matis.chedru@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matis.chedru@gmail.com)
