@@ -6,14 +6,11 @@
     Passionné par la conception logicielle et le développement d'applications interactives, je construis des projets allant des moteurs de jeux aux prototypes IoT.
   </p>
 
-  <a href="https://github.com/Matis-Chedru">
-    <img src="https://github-readme-stats.vercel.app/api?username=Matis-Chedru&show_icons=true&theme=transparent&hide_border=true&title_color=ED8B00&icon_color=ED8B00" alt="GitHub Stats" height="150"/>
-  </a>
 </div>
 
 ---
 
-## 🎯 Recherche d'Alternance / Stage (2026-2027)
+## 🎯 Recherche d'Alternance / Stage (2027-2028)
 
 Je suis activement à la recherche d'un **stage** ou d'une **alternance** en développement logiciel dans la région de Montpellier.
 
