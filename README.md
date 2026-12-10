@@ -42,7 +42,7 @@ Je suis activement à la recherche d'un **stage** ou d'une **alternance** en dé
 
 * 🃏 **[Dominion JavaFX]** : Développement complet d'une version numérique du jeu de société. Mise en place d'une architecture MVC, gestion complexe des états et des tours de jeu, et conception d'une interface graphique interactive.
 * ♠️ **[Java Blackjack Engine]** : Conception d'un moteur de jeu simulant les règles officielles du casino. Intégration d'une IA décisionnelle basée sur le calcul d'espérance de gain via 100 000 simulations Monte-Carlo.
-* 👾 **[DJ Manager - Code Game Jam]** : Développement rapide en équipe (8 personnes / 30h) d'un jeu vidéo 2D horrifique sous Godot Engine. Intégration des mécaniques de jeu et conception de l'UI.
+* 👾 **[Party on the deathfloor - Code Game Jam]** : Développement rapide en équipe (8 personnes / 30h) d'un jeu vidéo 2D horrifique sous Godot Engine. Intégration des mécaniques de jeu et conception de l'UI.
 * 🏠 **[Prototype IoT Domotique]** : Conception d'un système embarqué (Arduino, capteurs NFC) pour une chatière et un distributeur connectés, interfacé avec une application Android dédiée pour la gestion des notifications.
 
 *(N'hésitez pas à explorer mes dépôts publics pour consulter mon code !)*
